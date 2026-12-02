@@ -1,4 +1,4 @@
-# lanna-pali-archive
+# Lanna-pali-archive
 # คลังข้อความดิจิทัลคัมภีร์ล้านนา (Lanna Pali & Thai Text Archive)
 
 โครงการรวบรวมและสอบทานตัวบทวรรณกรรมและตำนานประวัติศาสตร์ล้านนาในรูปแบบข้อความล้วน (Plain Text)
